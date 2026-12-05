@@ -4,7 +4,7 @@
   "description": "2003 High School Portfolio =======================",
   "main": "index.js",
   "scripts": {
-    "start": "http-server . /welcome.html"
+    "dev": "http-server ."
   },
   "repository": {
     "type": "git",
